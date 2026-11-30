@@ -1,6 +1,8 @@
-**UDGAM LABS** · Video model · 212M-parameter generator, text-to-video and image-to-video
-
 # Drishya Tiny
+
+A 212M-parameter video generator: a text prompt, or a text prompt plus a first frame, becomes a 2-second 256×256 clip.
+
+[Model page](https://udgamlabs.com/models/drishya-tiny) · [Hugging Face](https://huggingface.co/udgamlabs/Drishya-Tiny) · [Try it](https://udgamlabs.com/models/drishya-tiny#try) · [Hugging Face Space](https://huggingface.co/spaces/udgamlabs/Drishya-Tiny) · [How we built it](https://udgamlabs.com/blog/drishya-tiny) · [Technical report](https://udgamlabs.com/research/drishya-tiny) ([PDF](docs/Drishya-Tiny-technical-report.pdf))
 
 Drishya Tiny is a 212M-parameter video generator trained from scratch, using the frozen Wan2.2 VAE and Flan-T5-Base
 text encoder. It turns a text prompt, or a text prompt plus a first frame, into a 2-second 256×256 clip.
@@ -8,8 +10,6 @@ text encoder. It turns a text prompt, or a text prompt plus a first frame, into 
 This repository holds everything behind it: the training code for the release model and for every earlier stage, the data
 preparation scripts, the evaluation code, the training logs and results of every stage (failed ones included), and the
 cost of every machine we rented. The weights are licensed separately (CC BY-NC 4.0).
-
-[Try it](https://huggingface.co/spaces/udgamlabs/Drishya-Tiny) · [Model card and weights](https://huggingface.co/udgamlabs/Drishya-Tiny) · [udgamlabs.com/models/drishya-tiny](https://udgamlabs.com/models/drishya-tiny) · [How we built it](https://udgamlabs.com/blog/drishya-tiny) · [Technical report](https://udgamlabs.com/research/drishya-tiny) ([PDF](docs/Drishya-Tiny-technical-report.pdf))
 
 Drishya (दृश्य) means "a scene, something seen".
 
@@ -284,6 +284,10 @@ storage. Every row, with machine type, minutes and price: [results/COST.md](./re
 
 ---
 
-Drishya Tiny by Udgam Labs · AI research from first principles
+## About Udgam Labs
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
